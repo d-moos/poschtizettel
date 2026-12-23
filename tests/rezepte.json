@@ -1,0 +1,121 @@
+{
+ "r279065": {
+  "name": "Soledurner Wysuppe (Solothurner Weinsuppe)",
+  "recipeYield": "4 Portionen",
+  "recipeIngredient": [
+   "100 g Rüebli",
+   "100 g Lauch",
+   "400 g Wasser",
+   "300 g Weisswein",
+   "1 Gemüsebouillonwürfel (für 0,5 l)",
+   "100 g Saucen-Halbrahm",
+   "2 Eigelbe",
+   "1 Prise Paprika",
+   "1 Prise Salz",
+   "1 Prise Pfeffer",
+   "&frac12; Bund Schnittlauch",
+   "1 Blätterteig",
+   "1 Ei"
+  ]
+ },
+ "r1228626": {
+  "name": "Mohnstrudel",
+  "recipeYield": "30 Portionen",
+  "recipeIngredient": [
+   "150 g Butter",
+   "180 g Milch",
+   "1 Würfel frische Hefe",
+   "120 g Zucker",
+   "500 g Weissmehl",
+   "6 Eigelb",
+   "&frac12; TL Salz",
+   "50 g Mandeln, ganz, ungeschält",
+   "50 g Baumnusshälften",
+   "420 g Blaumohnsamen",
+   "150 g Zucker",
+   "50 g Honig",
+   "100 g Sultaninen",
+   "30 g Butter",
+   "360 g Milch",
+   "40 g kandierte Früchte, gemischt, in kleinen Stücken",
+   "&frac14; TL Zimt, gemahlen",
+   "1 Orange",
+   "20 g Orangensaft",
+   "&frac12; TL Salz",
+   " Weissmehl",
+   "6 Eiweiss",
+   "180 g Zucker",
+   "20 - 40 g Orangensaft"
+  ]
+ },
+ "r2000810": {
+  "name": "Schokoladenküchlein aus den Varoma® Förmchen",
+  "recipeYield": "6 Portionen",
+  "recipeIngredient": [
+   "120 g Butter",
+   "150 g dunkle Schokolade, 50 % Kakao",
+   "70 g Milchschokolade",
+   "4 Eier",
+   "100 g Zucker",
+   "50 g Weissmehl",
+   "700 g Wasser",
+   " Vanilleglace",
+   " Beeren, gemischt, frisch"
+  ]
+ },
+ "r824487": {
+  "name": "Rindshuftsteaks mit Schmorzwiebel-Stampf und Sherry-Sauce",
+  "recipeYield": "4 Portionen",
+  "recipeIngredient": [
+   "2 EL pflanzliches Öl",
+   "4 Rindshuftsteaks",
+   "600 g Milch",
+   "100 g Butter",
+   "800 g Kartoffeln, mehligkochend",
+   "3 TL Salz",
+   "&frac12; TL Muskatnuss, gemahlen",
+   "200 g Zwiebel",
+   "&frac12; TL Pfeffer, gemahlen",
+   "30 g trockener Sherry",
+   "200 g Rahm",
+   "1 geh. TL Fleischbouillonextrakt",
+   "3 TL Maisstärke (z.B. Maizena)",
+   "20 g Senf",
+   "1 TL Worcestershire Sauce"
+  ]
+ },
+ "r1913378": {
+  "name": "Gefüllter Kürbis",
+  "recipeYield": "2 Portionen",
+  "recipeIngredient": [
+   "30 g Parmesan",
+   "5 Zweige Petersilie",
+   "1 Kürbis",
+   " Olivenöl",
+   " Salz",
+   " schwarzer Pfeffer, gemahlen",
+   "60 g Zwiebeln",
+   "20 g Olivenöl",
+   "30 g Stangensellerie",
+   "80 g Apfel",
+   "100 g Blumenkohl",
+   "&frac12; TL Salz",
+   "2 Prisen schwarzer Pfeffer, gemahlen",
+   "1 EL Apfelessig",
+   "1 EL Sojasauce",
+   "30 g Baumnusshälften",
+   "1200 g Wasser",
+   " Petersilie"
+  ]
+ },
+ "r166692": {
+  "name": "Champagner-Zitronen-Slush",
+  "recipeYield": "8 Becher",
+  "recipeIngredient": [
+   "4 Zitronen",
+   "500 g Champagner, trocken oder süss",
+   "800 g Eiswürfel",
+   "200 g Zucker"
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://images.openfoodfacts.org; connect-src 'self' https://r.jina.ai https://api.allorigins.win https://search.openfoodfacts.org https://images.openfoodfacts.org; base-uri 'none'; form-action 'self'">
+<meta name="referrer" content="no-referrer">
+<title>Poschtizettel</title>
+<meta name="description" content="Einkaufsliste mit Bildern, in der Reihenfolge des Ladens">
+<meta name="theme-color" content="#f1f3f4">
+<meta name="apple-mobile-web-app-title" content="Poschtizettel">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="app-icons/180.png">
+<link rel="icon" href="app-icons/192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app">
+  <header><div class="count" id="count" aria-live="polite"></div><button id="recipebutton">Rezept</button></header>
+  <main id="list"></main>
+</div>
+<div class="toast" id="toast" role="status" hidden><span></span><button>Rückgängig</button></div>
+<div class="add"><div id="suggest" hidden></div><form id="add"><input name="q" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="done" placeholder="Was brauchst du?" aria-label="Was brauchst du?"><button>Hinzufügen</button></form></div>
+<dialog id="card" aria-labelledby="cardname"></dialog>
+<dialog id="recipe" aria-labelledby="recipename"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
